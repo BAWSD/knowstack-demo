@@ -1,0 +1,1 @@
+{"code": 200, "message": "success", "data": {"total": 1, "avgtotal": 36.0, "avgretrieve": 32.0, "avggenerate": 4.0, "avghits": 6.0, "prompttokens": 0, "outputtokens": 0, "maxtotal": 36, "avggrounding": 1, "docs": 4, "chunks": 21, "kbs": 1, "today": 1, "last7": 1}}

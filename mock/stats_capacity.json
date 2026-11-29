@@ -1,0 +1,1 @@
+{"code": 200, "message": "success", "data": {"chunks": 21, "chunksWithVector": 21, "docs": 4, "avgRetrieveMs": 32.0, "maxRetrieveMs": 32, "avgTotalMs": 36.0}}

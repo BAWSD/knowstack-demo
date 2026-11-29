@@ -1,0 +1,1 @@
+{"code": 200, "message": "success", "data": {"hist": [{"label": "<50", "cnt": 1}, {"label": "50-100", "cnt": 0}, {"label": "100-200", "cnt": 0}, {"label": "200-500", "cnt": 0}, {"label": "500-1000", "cnt": 0}, {"label": ">=1000", "cnt": 0}], "p50": 36, "p90": 36, "p95": 36, "max": 36, "samples": 1}}
